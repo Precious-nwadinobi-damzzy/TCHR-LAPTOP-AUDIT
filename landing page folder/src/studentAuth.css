@@ -1,0 +1,5 @@
+ @import "tailwindcss";
+
+#student_instruction_box i{
+  @apply text-blue-600
+}

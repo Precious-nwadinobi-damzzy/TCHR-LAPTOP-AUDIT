@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAPTOP AUDIT</title>
+    <link rel="stylesheet" href="/landing page folder/dist/landingOut.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-[#071A52]">
+    <header class="flex gap-10 px-4 justify-between items-center sticky top-0">
+      <div class="flex gap-4">
+            <div class="bg-white p-2 rounded-xl flex shadow-[1px_1px_4px_1px_grey] w-full">
+              <img
+                src="/landing page folder/images/techrise Logo.png"
+                alt="techrise logo"
+                width="100"
+                height="10"
+              />
+            </div>
+            <h2 class="font-bold text-blue-600 md:text-[1.5rem]">TechRise</h2>
+          </div>
+            
+
+          <!-- nav============ -->
+      <nav class="text-[12px] flex gap-4 p-4 text-center">
+        <a href="/landing page folder/all html pages/studentLogin.html" class="p-2 bg-blue-600 text-white rounded-sm shadow-[1px_2px_2px_2px_rgb(0,0,0,0.1)] cursor-pointer">Student Login</a>
+        <a href="/landing page folder/all html pages/coordinatorLogin.html" class="p-2 bg-blue-600 text-white rounded-sm shadow-[1px_2px_2px_2px_rgb(0,0,0,0.1)] cursor-pointer min-w-2">Coordinator Login</a>
+      </nav>
+    </header>
+
+    <section class="bg-[#071A52] flex p-8 min-h-40">
+      <div class="space-y-8">
+        <p
+          class="text-[10px] p-2 bg-blue-900 w-35 rounded-2xl text-center text-blue-500"
+        >
+          Smart. <span class="text-blue-300">Secure.</span>
+          <span class="text-white">Simplified</span>
+        </p>
+
+        <h1 class="font-bold text-4xl text-white">
+          Laptop Asset <br />
+          Management <br />
+          <span class="text-blue-600">System</span>
+        </h1>
+
+        <p class="text-[12px] text-white">
+          A secure and smart way to manage Techrise Laptops, <br />
+          and streamline travel approvals across all LGAs.
+        </p>
+
+        <!-- This is for the three bootstrap icons -->
+        <div id="three_boxes" class="md:flex md:flex-row gap-16 justify-center mt-4 grid grid-cols-4  grid-rows-[250px_2fr]">
+          <div class="w-full items-center flex gap-8">
+          <div class="bg-blue-900 p-2 h-10 rounded-md">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <p>
+            Secure <br />
+            Verification
+          </p>
+          </div>
+
+          
+          <div class="w-full items-center flex gap-8">
+          <div class="bg-blue-900 p-2 h-10 rounded-md">
+            <i class="bi bi-clock"></i>
+          </div>
+          <p>
+            Real-time <br />
+            Tracking
+          </p>
+          </div>
+
+          <div class="w-full items-center flex gap-8">
+          <div class="bg-blue-900 p-2 h-10 rounded-md">
+            <i class="bi bi-file-earmark-text"></i>
+          </div>
+          <p>
+            Centralized <br />
+            Management
+          </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:block hidden w-2/3 -ml-22 -mt-4 min-h-3">
+        <img
+          src="/landing page folder/images/lappy img.png"
+          alt=""
+          class="w-full h-auto object-cover"
+        />
+      </div>
+    </section>
+
+    <!-- Verify Section -->
+    <!-- ==================================== -->
+    <section class="mt-6 space-y-4 bg-white pb-10 -mb-10 pt-4 px-4">
+      <div class="text-center">
+        <h2 class="font-bold">Verify Your Access</h2>
+        <div class="border-b-3 border-b-blue-700 w-10 m-auto"></div>
+        <!-- This div on top is the blue line -->
+
+        <p class="text-[12px] mt-2">
+          To access the system, you must first verify your identity.
+        </p>
+      </div>
+
+      <!-- TWo boxes -->
+      <div class="md:grid md:grid-cols-[250px_260px] flex flex-col justify-center gap-6">
+        <!-- Students -->
+
+        <div class="shadow-[1px_1px_4px_grey] p-4 rounded-2xl">
+          <div class="flex gap-6">
+            <div
+              class="bg-blue-100 w-14 h-14 p-2 flex items-center text-4xl rounded-2xl"
+            >
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+
+            <div>
+              <p class="font-bold">Student Verification</p>
+              <p class="text-[10px]">
+                Verify Your access as a Techrise <br />
+                student to continue.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="/landing page folder/all html pages/studentAuth.html"
+            class="py-2 px-4 flex gap-8 bg-blue-600 text-white mt-6 text-[10px] rounded-sm"
+          >
+            Verify as Student <span><i class="bi bi-arrow-right"></i></span
+          ></a>
+        </div>
+
+        <!-- Cordinators -->
+        <div class="shadow-[1px_1px_4px_grey] p-6 rounded-2xl">
+          <div class="flex gap-6">
+            <div
+              class="bg-blue-100 w-14 h-14 p-2 flex items-center text-4xl rounded-2xl"
+            >
+              <i class="bi bi-people-fill w-900"></i>
+            </div>
+
+            <div>
+              <p class="font-bold text-sm">LGA Coordinator Verification</p>
+
+              <p class="text-[10px]">
+                Verify Your access as an LGA <br />coordinator to continue.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="/landing page folder/all html pages/coordinatorAuth.html"
+            class="py-2 px-4 flex gap-16 w-full bg-blue-600 text-white mt-6 text-[10px] rounded-sm"
+          >
+            Verify as a Coordinator
+            <span><i class="bi bi-arrow-right"></i></span
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THIRD SECTION -->
+    <!-- WHY THIS SYSTEM? -->
+    <section class="text-center bg-slate-50 mt-8 p-4">
+      <h2 class="font-bold text-slate-800">Why This System?</h2>
+      <div class="border-b-3 border-b-blue-700 w-10 m-auto"></div>
+
+      <!--HOUSES THE FOUR BOXES  -->
+      <div class="md:flex grid grid-cols-2 justify-around gap-6 mt-4">
+        <!-- first box -->
+        <div
+          class="flex flex-col items-center p-6 border-r-2 border-r-slate-200"
+        >
+          <div class="bg-blue-50 text-blue-500 text-2xl rounded-full p-2 w-12">
+            <i class="bi bi-shield-check"></i>
+          </div>
+
+          <div>
+            <p class="text-black font-bold text-sm">Accountability</p>
+
+            <p class="text-[12px] font-semibold">
+              Ensure every laptop is tracked and accountable from assignment to
+              return.
+            </p>
+          </div>
+        </div>
+
+        <!-- Second box -->
+        <div
+          class="flex flex-col items-center p-6 border-r-2 border-r-slate-200"
+        >
+          <div class="bg-blue-50 text-blue-500 text-2xl rounded-full p-2 w-12">
+            <i class="bi bi-clock"></i>
+          </div>
+
+          <div>
+            <p class="text-black font-bold text-sm">Efficiently</p>
+
+            <p class="text-[12px] font-semibold">
+              Automate approvals and reduce manual processes saving time and
+              resources.
+            </p>
+          </div>
+        </div>
+
+        <!-- Third box -->
+
+        <div
+          class="flex flex-col items-center p-6 border-r-2 border-r-slate-200"
+        >
+          <div class="bg-blue-50 text-blue-500 text-2xl rounded-full p-2 w-12">
+            <i class="bi bi-bar-chart"></i>
+          </div>
+
+          <div>
+            <p class="text-black font-bold text-sm">Transparency</p>
+
+            <p class="text-[12px] font-semibold">
+              Real-time data and reports for better visibility and informed
+              decisions.
+            </p>
+          </div>
+        </div>
+
+        <!-- forth box -->
+        <div class="flex flex-col items-center p-6 border-r-2 border-r-slate-200 md:border-0">
+          <div class="bg-blue-50 text-blue-500 text-2xl rounded-full p-2 w-12">
+            <i class="bi bi-lock"></i>
+          </div>
+
+          <div>
+            <p class="text-black font-bold text-sm">Security</p>
+
+            <p class="text-[12px] font-semibold">
+              Role-based accesss and secure verification to protect system
+              integrity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section -->
+    <!-- =-================ -->
+    <footer class="bg-slate-900 te xt-white space-y-4 pt-6 px-8 pb-6">
+      <div class="flex gap-10 justify-around">
+        <div class="space-y-2">
+          <div class="flex gap-4">
+            <div
+              class="bg-white border-transparent shadow-[1px_1px_4px_1px_grey] p-2 rounded-xl"
+            >
+              <img
+                src="/landing page folder/images/techrise Logo.png"
+                alt=""
+                width="90"
+                height="10"
+              />
+            </div>
+            <h2 class="font-bold text-white text-2xl">TechRise</h2>
+          </div>
+
+          <p class="text-[14px] text-white tracking-wide">
+            Redefining the Future <br />
+            Rise in Tech through TECHRISE!
+          </p>
+        </div>
+
+        <div class="text-white">
+          <p>About</p>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br>
+            Aperiam veniam unde dignissimos cupiditate culpa fugit repellat, <br> neque molestiae hic ad laudantium, <br> 
+            vero ex aliquam consequatur ipsa id at ratione saepe!</p>
+        </div>
+
+        <div class="text-white text-[14px] space-y-2">
+          <p class="font-bold text-[16px]">Contact Us</p>
+
+          <div class="flex gap-2">
+            <i class="bi bi-inbox"></i>
+            <p>info@abiatechrise.ng</p>
+          </div>
+
+          <div class="flex gap-2">
+            <i class="bi bi-telephone"></i>
+            <p>+234 000 000 0000</p>
+          </div>
+
+          <div class="flex gap-2">
+            <i class="bi bi-geo-alt"></i>
+            <p>Abia State, Nigeria.</p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="text-[14px] text-center border-t border-t-slate-700 w-full mt-6"
+      >
+        <p class="text-center text-white">© 2026 TechRise. All rights reserved</p>
+      </div>
+    </footer>
+  </body>
+
+  <!-- milesjohnmighty3@gmail.com -->
+</html>

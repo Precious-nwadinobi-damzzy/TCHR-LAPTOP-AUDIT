@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+#instruction_box i{
+  @apply text-blue-600
+}
+
+#coordinator_pswd_requirement i{
+    @apply text-green-800
+}
+
+
+

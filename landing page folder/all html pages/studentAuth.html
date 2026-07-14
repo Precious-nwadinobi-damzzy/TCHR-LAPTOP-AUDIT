@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  />
+ <link rel="stylesheet" href="/landing page folder/dist/studentAuthOut.css">
+  </head>
+  <body class="bg-slate-800 p-6 min-h-screen">
+    <header class="text-white sticky top-1.5">
+      <div class="flex gap-4">
+        <div
+          class="bg-white border-transparent shadow-[1px_1px_4px_1px_grey] p-2 rounded-2xl flex"
+        >
+          <img
+            src="/landing page folder/images/techrise Logo.png"
+            alt=""
+            width="90"
+            height="10"
+          />
+        </div>
+        <h2 class="font-bold text-white text-[25px]">TechRise</h2>
+      </div>
+      <p class="text-[12px] mt-2">Laptop Audit & Distribution System</p>
+    </header>
+
+    <!-- ===============Houses the write up before the form -->
+
+    <div class="text-white flex flex-col items-center mb-4">
+      <div
+        class="text-blue-500 text-[45px] bg-blue-900 w-16 h-16 p-2 rounded-full flex items-center my-4"
+      >
+        <i class="bi bi-mortarboard-fill"></i>
+      </div>
+
+      <h2 class="text-white font-bold text-[15px] tracking-wider mb-2">Student Verification</h2>
+      <p class="text-[10px]">
+        Enter your details below to verify your identify. <br />
+        Only verified students can create an account.
+      </p>
+    </div>
+
+    <form action="" class="bg-white m-auto p-4 px-8 w-full md:w-3xl rounded-2xl">
+      <h2 class="font-bold text-[14px] ">Verify Your Identity</h2>
+      <p class="text-[12px] mb-4">
+        Enter the information as registered by the administrator.
+      </p>
+      <section class="md:flex justify-around gap-6">
+        <div class="space-y-4">
+          <!-- This is for the for white input area in the form -->
+          <div>
+            <!-- The inputs========= -->
+            <label for="lga" class="text-[15px] font-bold">Select LGA</label>
+
+            <!-- everything in the lga drop-down -->
+            <div
+              class="text-gray-400 border border-gray-300 flex flex-2 gap-4 w-full md:min-w-2xs pl-2 rounded-sm"
+            >
+              <i class="bi bi-geo-alt"></i>
+
+              <select
+                name="lga"
+                id="lga_dropdown"
+                required
+                class="w-full outline-none"
+              >
+                <option value="select_lga" disabled selected class="bg-red-300">
+                  -- Select your LGA --
+                </option>
+                <option value="aba_north">Aba North</option>
+                <option value="aba_south">Aba South</option>
+                <option value="arochukwu">Arochukwu</option>
+                <option value="bende">Bende</option>
+                <option value="ikwuano">Ikwuano</option>
+                <option value="isiala_ngwa_north">Isiala Ngwa North</option>
+                <option value="isiala_ngwa_south">Isiala Ngwa South</option>
+                <option value="isuikwuato">Isuikwuato</option>
+                <option value="obingwa">Obingwa</option>
+                <option value="ohafia">Ohafia</option>
+                <option value="osisioma_ngwa">Osisioma Ngwa</option>
+                <option value="ugwunagbo">Ugwunagbo</option>
+                <option value="ukwa_east">Ukwa East</option>
+                <option value="ukwa_west">Ukwa West</option>
+                <option value="umuahia_north">Umuahia North</option>
+                <option value="umuahia_south">Umuahia South</option>
+                <option value="umunneochi">Umunneochi</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <!-- The inputs for course========= -->
+            <label for="course" class="text-[15px] font-bold"
+              >Select Course</label
+            >
+
+            <!-- everything in the course drop-down -->
+            <div
+              class="text-gray-400 border border-gray-300 flex flex-2 gap-4 w-full pl-2 rounded-sm"
+            >
+              <i class="bi bi-book"></i>
+
+              <select
+                name="course"
+                id="course_dropdown"
+                required
+                class="w-full outline-none"
+              >
+                <option value="select_lga" disabled selected class="bg-red-300">
+                  -- Select your Course --
+                </option>
+                <option value="fullstack_development">
+                  Fullstack Development
+                </option>
+                <option value="cyber_security">
+                  Cyber Security and DevSec
+                </option>
+                <option value="enterprise_python">Enterprise Python</option>
+                <option value="ai_ml">Ai & ML</option>
+                <option value="cad">CAD & Manufacturing</option>
+                <option value="cfeative_arts">Creative Arts</option>
+                <option value="ui_ux">UI Ux Design</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Third input -->
+
+          <div>
+            <!-- The inputs for students id========= -->
+            <label for="student_id" class="text-[15px] font-bold"
+              >Student Id</label
+            >
+
+            <!-- everything in the student id input field -->
+            <div
+              class="text-gray-400 border border-gray-300 flex flex-2 gap-4 w-full pl-2 rounded-sm"
+            >
+              <i class="bi bi-person"></i>
+
+              <input
+                type="text"
+                placeholder="Enter your Student ID"
+                class="outline-none w-90"
+              />
+            </div>
+          </div>
+          <!-- ============================================== -->
+          <!-- closing tag for the main div that houses this other input divs -->
+
+          <button
+            class="flex gap-2 bg-blue-800 text-white w-full justify-center rounded-2xl p-2"
+          >
+            <i class="bi bi-shield-check"></i>
+            Verify Identity
+          </button>
+        </div>
+
+        <!-- ===================================== -->
+
+        <!-- INSTRUCTION -->
+        <div
+          class="bg-blue-100 text-[12px] space-y-4 rounded-2xl p-4 min-h-40 mt-4"
+        id="student_instruction_box">
+          <div class="text-blue-500 font-semibold flex gap-2">
+            <i class="bi bi-info-square"></i>
+            <p>Important Information</p>
+          </div>
+
+          <div class="flex gap-2">
+            <i class="bi bi-shield-check"></i>
+            <p>
+              Ensure the LGA, Course and Student ID <br />match what was
+              provided during registration
+            </p>
+          </div>
+
+          <div class="flex gap-2">
+            <i class="bi bi-shield-check"></i>
+            <p>If you can't find your record, contact your administrator</p>
+          </div>
+
+          <div class="flex gap-2">
+            <i class="bi bi-shield-check"></i>
+            <p>Each LGA has a maximum of <span class="text-blue-700 font-bold">50</span> students.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================== -->
+      <!-- second form that will be hidden -->
+      <section class="mt-4">
+        <div>
+        <h2 class="font-bold">Create Your Account</h2>
+        <p class="text-[12px]">
+          Your identity has been verified. Please set up your account to
+          continue.
+        </p>
+        </div>
+
+        <section
+        class="md:flex gap-6 justify-between mt-4">
+          <div class="space-y-3 text-gray-400 w-full md:w-100">
+            <!-- input all the information here -->
+            <label for="email" class="font-bold text-[15px] text-black"
+              >Email Address</label
+            >
+            <!-- Div for the email input -->
+            <div class="flex gap-2 border border-slate-200 px-2 items-center w-full rounded-sm">
+              <i class="bi bi-inbox"></i>
+              <input
+                type="email"
+                placeholder="Enter your active email address"
+                class="w-100 outline-blue-500"
+              />
+            </div>
+
+            <div>
+              <label for="password" class="font-bold text-[14px] text-black"
+                >Create Password</label
+              >
+              <!-- Div for the password input -->
+              <div class="flex gap-2 border border-slate-200 px-2 w-full rounded-sm">
+                <i class="bi bi-lock"></i>
+                <input
+                  type="password"
+                  placeholder="Create a strong password"
+                  class="w-100 outline-blue-500"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="password" class="font-bold text-[15px] text-black"
+                >Confirm Password</label
+              >
+              <!-- Div for the confirm paswd input -->
+              <div class="flex gap-2 border border-slate-200 px-2 w-full rounded-sm">
+                <i class="bi bi-lock"></i>
+                <input
+                  type="password"
+                  placeholder="Confirm your password"
+                  class="w-100 outline-blue-500"
+                />
+              </div>
+            </div>
+
+            <!-- ============ -->
+            <button
+              class="flex gap-2 text-white bg-blue-800 mt-4 w-full p-2 justify-center rounded-2xl"
+            >
+              <i class="bi bi-lock"></i>
+              Create Account
+            </button>
+          </div>
+
+          <!-- ========================= -->
+          <!-- The password requirement box -->
+          <div
+            class="bg-blue-100 text-[12px] space-y-4 rounded-2xl p-4 max-h-40 mt-4 w-full md:w-2/5"
+          >
+            <div class="flex gap-2 text-green-800 font-semibold">
+              <i class="bi bi-shield-check"></i>
+              <p>Password Requirements</p>
+            </div>
+
+            <div class="flex gap-2">
+              <i class="bi bi-shield-check text-green-800"></i>
+              <p>At least 8 characters long</p>
+            </div>
+
+            <div class="flex gap-2">
+              <i class="bi bi-shield-check text-green-800"></i>
+              <p>Include uppercase and lowercase letters</p>
+            </div>
+
+            <div class="flex gap-2">
+              <i class="bi bi-shield-check text-green-800"></i>
+              <p>Include at least one special character</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </form>
+
+    <!-- The footer of the page -->
+     <footer class="flex justify-around text-white text-[13px] mt-4 gap-4">
+      <p>© 2026 TechRise. All rights reserved.</p>
+
+      <div class="flex gap-2">
+        <i class="bi bi-lock"></i>
+        <p>Your information is secure and encrypted</p>
+      </div>
+    </footer>
+  </body>
+</html>
