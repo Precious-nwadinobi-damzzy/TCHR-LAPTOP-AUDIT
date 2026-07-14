@@ -14,3 +14,12 @@
     w-20
 }
 
+
+@media screen and (max-width:400px){
+   #three_boxes{
+    display: grid;
+    grid-template-columns: repeat(2, 160px);
+   }
+
+   
+}
